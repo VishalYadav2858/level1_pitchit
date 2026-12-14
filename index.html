@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="StockPilot is an intelligent inventory management platform that helps businesses manage stock, track sales and grow smarter.">
+
+    <meta name="keywords" content="inventory management, stock management, business analytics, StockPilot">
+
+    <meta name="author" content="Your Name">
+
+    <title>StockPilot – Smart Inventory Management</title>
+
+    <!-- Website stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header" id="home">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">S</span>
+                StockPilot<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-outline">Sign in</a>
+                <a href="#pricing" class="btn btn-primary">Get Started ↗</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero section-padding">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="hero-badge">
+                        <span class="status-dot"></span>
+                        Smarter inventory starts here
+                    </div>
+
+                    <h1>
+                        Take Control of
+                        <span>Your Inventory.</span>
+                        Grow Without Limits.
+                    </h1>
+
+                    <p class="hero-description">
+                        Meet the smarter way to manage your business.
+                        Track inventory, monitor sales and make better
+                        decisions — all from one powerful platform.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#pricing" class="btn btn-primary btn-large">
+                            Start Free Today <span>↗</span>
+                        </a>
+
+                        <a href="#features" class="btn btn-secondary btn-large">
+                            Explore Features
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="avatar-stack" aria-hidden="true">
+                            <span>JD</span>
+                            <span>MK</span>
+                            <span>AS</span>
+                            <span>+</span>
+                        </div>
+
+                        <div>
+                            <strong>Built for growing businesses</strong>
+                            <p>One place for your entire inventory.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Dashboard Preview -->
+
+                <div class="hero-visual">
+
+                    <div class="dashboard-card">
+
+                        <div class="dashboard-top">
+                            <div>
+                                <span class="dashboard-label">BUSINESS OVERVIEW</span>
+                                <h3>Dashboard</h3>
+                            </div>
+
+                            <span class="live-badge">
+                                <span class="status-dot"></span>
+                                Live Preview
+                            </span>
+                        </div>
+
+                        <div class="dashboard-stats">
+
+                            <div class="stat-card">
+                                <span>Total Revenue</span>
+                                <h3>$48,290</h3>
+                                <small class="positive">↗ 12.8% this month</small>
+                            </div>
+
+                            <div class="stat-card">
+                                <span>Total Products</span>
+                                <h3>1,284</h3>
+                                <small class="positive">↗ 8.2% this month</small>
+                            </div>
+
+                        </div>
+
+                        <div class="chart-card">
+                            <div class="chart-heading">
+                                <div>
+                                    <span>Sales Performance</span>
+                                    <h3>$24,560</h3>
+                                </div>
+                                <span class="chart-period">This week</span>
+                            </div>
+
+                            <div class="chart-bars" aria-label="Illustrative weekly sales chart">
+                                <div style="height: 40%"></div>
+                                <div style="height: 65%"></div>
+                                <div style="height: 50%"></div>
+                                <div style="height: 85%"></div>
+                                <div style="height: 60%"></div>
+                                <div style="height: 95%"></div>
+                                <div style="height: 75%"></div>
+                            </div>
+
+                            <div class="chart-days">
+                                <span>Mon</span>
+                                <span>Tue</span>
+                                <span>Wed</span>
+                                <span>Thu</span>
+                                <span>Fri</span>
+                                <span>Sat</span>
+                                <span>Sun</span>
+                            </div>
+                        </div>
+
+                        <div class="inventory-preview">
+                            <div class="inventory-heading">
+                                <h3>Recent Products</h3>
+                                <span>View all →</span>
+                            </div>
+
+                            <div class="product-row">
+                                <span class="product-icon purple">⌚</span>
+                                <div>
+                                    <strong>Smart Watch</strong>
+                                    <small>Electronics</small>
+                                </div>
+                                <span class="stock-count">124 units</span>
+                            </div>
+
+                            <div class="product-row">
+                                <span class="product-icon orange">🎧</span>
+                                <div>
+                                    <strong>Wireless Headphones</strong>
+                                    <small>Accessories</small>
+                                </div>
+                                <span class="stock-count">86 units</span>
+                            </div>
+
+                            <div class="product-row">
+                                <span class="product-icon green">⌨️</span>
+                                <div>
+                                    <strong>Mechanical Keyboard</strong>
+                                    <small>Electronics</small>
+                                </div>
+                                <span class="stock-count">52 units</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-notification">
+                        <span class="notification-icon">✓</span>
+                        <div>
+                            <strong>Stock updated!</strong>
+                            <small>Inventory is up to date.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRUST SECTION ================= -->
+
+        <section class="trust-section">
+            <div class="container trust-content">
+                <p>ONE SMARTER PLATFORM FOR EVERY BUSINESS</p>
+
+                <div class="trust-items">
+                    <span>✦ Retail</span>
+                    <span>✦ E-commerce</span>
+                    <span>✦ Wholesale</span>
+                    <span>✦ Manufacturing</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= FEATURES SECTION ================= -->
+
+        <section class="features section-padding" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">POWERFUL FEATURES</span>
+
+                    <h2>
+                        Everything you need.
+                        <span>Nothing you don't.</span>
+                    </h2>
+
+                    <p>
+                        Run your business with confidence using powerful
+                        tools designed to simplify everyday operations.
+                    </p>
+                </div>
+
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon purple-bg">▦</div>
+
+                        <h3>Smart Inventory Tracking</h3>
+
+                        <p>
+                            Keep every product organized. Monitor stock
+                            levels and know exactly what is available
+                            across your business.
+                        </p>
+
+                        <a href="#pricing" class="feature-link">
+                            Explore feature →
+                        </a>
+                    </article>
+
+
+                    <article class="feature-card featured-card">
+                        <div class="feature-icon blue-bg">↗</div>
+
+                        <h3>Real-Time Analytics</h3>
+
+                        <p>
+                            Turn your business data into meaningful
+                            insights. Understand sales trends and
+                            make smarter decisions.
+                        </p>
+
+                        <a href="#pricing" class="feature-link">
+                            Explore feature →
+                        </a>
+                    </article>
+
+
+                    <article class="feature-card">
+                        <div class="feature-icon orange-bg">⚡</div>
+
+                        <h3>Smart Stock Alerts</h3>
+
+                        <p>
+                            Never miss a restock opportunity. Get
+                            notified when products run low and
+                            stay ahead of demand.
+                        </p>
+
+                        <a href="#pricing" class="feature-link">
+                            Explore feature →
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-section section-padding" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">SIMPLE WORKFLOW</span>
+
+                    <h2>
+                        Up and running in
+                        <span>three simple steps.</span>
+                    </h2>
+
+                    <p>
+                        Less time managing inventory. More time
+                        growing your business.
+                    </p>
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <article class="step-card">
+                        <span class="step-number">01</span>
+                        <div class="step-icon">▤</div>
+                        <h3>Add Your Products</h3>
+                        <p>
+                            Organize your products, categories,
+                            prices and available quantities.
+                        </p>
+                    </article>
+
+
+                    <article class="step-card">
+                        <span class="step-number">02</span>
+                        <div class="step-icon">⌁</div>
+                        <h3>Track Your Business</h3>
+                        <p>
+                            Monitor inventory, sales and orders
+                            from one centralized dashboard.
+                        </p>
+                    </article>
+
+
+                    <article class="step-card">
+                        <span class="step-number">03</span>
+                        <div class="step-icon">↗</div>
+                        <h3>Grow With Insights</h3>
+                        <p>
+                            Use smart analytics to improve
+                            operations and make informed decisions.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PRICING SECTION ================= -->
+
+        <section class="pricing section-padding" id="pricing">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">SIMPLE PRICING</span>
+
+                    <h2>
+                        Plans that grow
+                        <span>with your business.</span>
+                    </h2>
+
+                    <p>
+                        Start small, scale confidently.
+                        Choose the plan that works for you.
+                    </p>
+                </div>
+
+
+                <div class="pricing-grid">
+
+
+                    <!-- Starter Plan -->
+
+                    <article class="pricing-card">
+
+                        <span class="plan-name">STARTER</span>
+
+                        <h3>Free</h3>
+
+                        <p class="plan-description">
+                            Perfect for individuals and small businesses.
+                        </p>
+
+                        <a href="#footer" class="btn btn-outline pricing-btn">
+                            Get Started
+                        </a>
+
+                        <div class="plan-divider"></div>
+
+                        <p class="plan-includes">What's included</p>
+
+                        <ul class="plan-features">
+                            <li>✓ Up to 100 products</li>
+                            <li>✓ Basic inventory tracking</li>
+                            <li>✓ Basic dashboard</li>
+                            <li>✓ Email support</li>
+                        </ul>
+
+                    </article>
+
+
+                    <!-- Growth Plan -->
+
+                    <article class="pricing-card popular-plan">
+
+                        <span class="popular-badge">MOST POPULAR</span>
+
+                        <span class="plan-name">GROWTH</span>
+
+                        <h3>$29 <small>/ month</small></h3>
+
+                        <p class="plan-description">
+                            For growing businesses ready to scale.
+                        </p>
+
+                        <a href="#footer" class="btn btn-primary pricing-btn">
+                            Choose Growth
+                        </a>
+
+                        <div class="plan-divider"></div>
+
+                        <p class="plan-includes">Everything in Starter, plus</p>
+
+                        <ul class="plan-features">
+                            <li>✓ Unlimited products</li>
+                            <li>✓ Advanced analytics</li>
+                            <li>✓ Smart stock alerts</li>
+                            <li>✓ Sales reports</li>
+                            <li>✓ Priority support</li>
+                        </ul>
+
+                    </article>
+
+
+                    <!-- Enterprise Plan -->
+
+                    <article class="pricing-card">
+
+                        <span class="plan-name">ENTERPRISE</span>
+
+                        <h3>$79 <small>/ month</small></h3>
+
+                        <p class="plan-description">
+                            Advanced tools for larger organizations.
+                        </p>
+
+                        <a href="#footer" class="btn btn-outline pricing-btn">
+                            Contact Sales
+                        </a>
+
+                        <div class="plan-divider"></div>
+
+                        <p class="plan-includes">Everything in Growth, plus</p>
+
+                        <ul class="plan-features">
+                            <li>✓ Multiple locations</li>
+                            <li>✓ Team management</li>
+                            <li>✓ Advanced permissions</li>
+                            <li>✓ Custom reports</li>
+                            <li>✓ Dedicated support</li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+                <p class="pricing-note">
+                    All prices are illustrative for this project.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TESTIMONIALS ================= -->
+
+        <section class="testimonials section-padding" id="testimonials">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">CUSTOMER STORIES</span>
+
+                    <h2>
+                        Made for businesses.
+                        <span>Loved by people.</span>
+                    </h2>
+
+                    <p>
+                        Example testimonials showing the value
+                        StockPilot aims to deliver.
+                    </p>
+                </div>
+
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            "StockPilot gives us a much clearer
+                            picture of our inventory. Managing
+                            products feels easier and more organized."
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar avatar-purple">AM</div>
+                            <div>
+                                <strong>Alex Morgan</strong>
+                                <small>Retail Business Owner</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial-card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            "The dashboard concept is exactly what
+                            we need. Sales insights and stock
+                            visibility make business decisions easier."
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar avatar-blue">SK</div>
+                            <div>
+                                <strong>Sarah Kim</strong>
+                                <small>E-commerce Founder</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial-card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            "The stock alert feature could save
+                            us from missing important restocks.
+                            A simple approach to a real problem."
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar avatar-orange">RJ</div>
+                            <div>
+                                <strong>Ryan Johnson</strong>
+                                <small>Store Manager</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="testimonial-note">
+                    Note: These are fictional sample testimonials,
+                    not actual customer endorsements.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FAQ SECTION ================= -->
+
+        <section class="faq-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">GOT QUESTIONS?</span>
+                    <h2>Frequently asked <span>questions.</span></h2>
+                </div>
+
+
+                <div class="faq-list">
+
+                    <details class="faq-item">
+                        <summary>What is StockPilot?</summary>
+                        <p>
+                            StockPilot is a proposed inventory
+                            management platform designed to help
+                            businesses organize products, monitor
+                            stock and understand sales performance.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is there a free plan?</summary>
+                        <p>
+                            Yes. Our sample pricing includes a free
+                            Starter plan for smaller businesses.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I manage multiple locations?</summary>
+                        <p>
+                            The proposed Enterprise plan includes
+                            multiple-location management.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Does StockPilot provide analytics?</summary>
+                        <p>
+                            Yes. The planned platform includes sales
+                            insights, inventory reports and dashboard
+                            analytics.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FINAL CTA ================= -->
+
+        <section class="final-cta section-padding">
+
+            <div class="container">
+
+                <div class="cta-content">
+                    <span class="section-tag">READY TO GROW?</span>
+
+                    <h2>
+                        Your inventory.
+                        Your business.
+                        <span>Your control.</span>
+                    </h2>
+
+                    <p>
+                        Take the first step toward smarter
+                        inventory management with StockPilot.
+                    </p>
+
+                    <a href="#pricing" class="btn btn-light btn-large">
+                        Get Started Today ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer" id="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">S</span>
+                        StockPilot<span class="logo-dot">.</span>
+                    </a>
+
+                    <p>
+                        Smarter inventory management.
+                        Better business decisions.
+                        Bigger possibilities.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#how-it-works">How it works</a>
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#home">About</a>
+                    <a href="#testimonials">Customer Stories</a>
+                    <a href="#footer">Contact</a>
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="#footer">Help Center</a>
+                    <a href="#footer">Documentation</a>
+                    <a href="#footer">Privacy Policy</a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear">2026</span>
+                    StockPilot. All rights reserved.
+                </p>
+
+                <p>Designed with purpose. Built for growth.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
